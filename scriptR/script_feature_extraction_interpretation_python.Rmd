@@ -50,7 +50,7 @@ Define parameters for the analysis:
 ```{r, parameters}
 peakSize=201
 kpeaks=4000
-expe="DNase"
+expe="CTCF"
 DNAletters=c("A","C","G","T")
 vocab_size=length(DNAletters)
 ```
